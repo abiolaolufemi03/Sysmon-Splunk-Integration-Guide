@@ -14,7 +14,7 @@ This repository documents the process of:
 
 ## Prerequisites
 
-- Windows machine (tested on recent versions)
+- Windows machine
 - Splunk Enterprise installed and running
 - Administrative privileges
 
